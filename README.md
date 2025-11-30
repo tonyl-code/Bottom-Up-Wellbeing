@@ -1,1 +1,1 @@
-![alt text](flowchart.jpeq)
+![alt text](flowchart.jpeg)
